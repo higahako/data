@@ -1,0 +1,349 @@
+{
+  "version": 1,
+  "world": "udon-autolock",
+  "issued_at": "2026-12-16T13:09:39+09:00",
+  "salt": "udon-a9feac80d5e90b373d8d9a8a5093bf37",
+  "entries": [
+    {
+      "name_hash": "f022b68a854312bdff58035d3de48de4bbb7e8dedcc2fb467cff083d6c686e1a",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "60c529cc7712f893d8104473c23ba27456026111f7e6c010928420174d990502",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "f81c815eb086b3e3092266644745a66e51e0cd6efbac04397b68327ff980ec91",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "5d5666d0cc3c0bd15ad313be93111a9db52bec39a42dd9f2909c362b6952b5ab",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "b6afefc28868ed8058523069f5cadff77d8edf91aed1632e43af0840446bc7ea",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "78f1317a9e2f9e8b146579457d5f6f6e028755754f841cc85e4f50cdc40b3c92",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "908550e3e86016c60311074a34b8bab29df0c7dd4d4c34690587ba28e3502cb9",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "6fb45e556c399a2e36585cc32fa54d760f69e77b56fc7fbe9cffef7746875830",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "aac9d7487f96bbdef7117574a4a4ae395d1ed88e6865df9b82acc640dbce4794",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "454fdfc37d778c7ad4e98494e540ff8836ffde19ec40d1be70e3e011e1457dfb",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "ea0a5efae0deeaeff89c3574c731964dc45c5d0f11050384eb06825d8ba0fc2a",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "432440f21d1c09dcec12a488445922eecdec92b1aa08773647830c2627ab8b81",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "0b3673fe113e1d6f86355308446b9574d47bfa444f0e02677697b2bae920011d",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "60c9287eabccb98d9071ae0bf2632f88a454934f31431c7fce69178d6ea070e7",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "f2ba8e22a12e6a13490e2a40959d0575e040db720a9a5abd0a4093f4b3c19163",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "2a21201c9a0d548c259fbb32a9fc0e5639ed0a111ccadd8adb57925c59e6709d",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "c7372c5415ed5a124967a472bbe1ac606f87ebf36e348919f11e47941f070b7c",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "aa222e0262d579ee0db9a1dea457e0a1df7301af1e56d5b3c1e5dd856a93166f",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "006eadf42b4054d0a058701054fadd5945c23de2c73989dec2f96b401df792fc",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "add5efddcb205b229f69a5b2c6c6be006feb4917566c4a8fc649f3eb1ffc4da6",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "6ed810575aac7e2610e50c242acedb466802c610bb0a835a3ce92859861be055",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "b667a592c0710aa7d296f484ad48874ea2f2d91b0322cb71fa9b2f5aa2ce5df8",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "f8b39970588256ae7337ecb74a7e803bd7332894dc8c352df4000a055edce24c",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "a1af31ae9c86e41dfecbfb345dec679500db06b62f095a30d1993da44c6ff49c",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "0f8090d56f4906f97c1f733f39605825cfb77c843125d0b52e0e60492a15197f",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "72320b0ac376cf36e5892436f386b2613185d8081bb3833a24aa2c4460a5c9f3",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "5ce306459dbc81ed9157e0dc1d3df25535f7c1188136a480586dccb079f59c4e",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "d69f32dddd933a510e0684a26ebbb6e8b2ed017d38d45a278c37d8f4db560b62",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "40c87662f7fe395568b9c95720a69fcf194c1a200e6ef927cae128df3d9b468b",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "a3ef093bc80988b4c10d0a134800000147b2da085f41f203f10f0113dbab02b6",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "2782609f1a25693ff1256a606a7a81e18361989e7224694ced05b99ac130c4ea",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "a6cd4e62823098f0c6d6462b19f62427e84b74e732bc30f323e12a0fe504068e",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "4081b5becbf7c226fdbb8d4cc9dc6c2c8b079f44b54282251be702f0cb7384ef",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "4aeda52960d036d52ed50da13bb0666dedbb37d23bed5ea1aa696c4e92dc2c52",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "d531d6c999e828a83737d51a4626e72ba529eb5ad1af6d10f58453c425e77627",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "7db0def7200f2a0f451df124dcdcbd5e9bf4aba316ba6aad01ad79b6c9f29e15",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "613ea323b3f23905eecf8a3bbd2e55058b8f6abcb823926c49147f71a2d32775",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "4c52468304f6a165ae4333c961d39ff580709caf5baede5b3859117178579e97",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "8bd781e8dbb7f7077cea6ba2d1c4aff47d758bce5a7198563392f05d5979b7c2",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "168c736cc729fc1cf93ad995a34868b0a2093dbf6d46ddbed0fe72db8d075826",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "236e6454d815e4b88f95b9242cf69c5fe08ce12fb01f34440dd31ffeee019545",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "4737fff53620f5c1849dfb21149de7ea7828bc91f1cd965092ed6865933ed4a4",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "a0a0fd5ab36feb267723eb6954c1cdc13df46ab9880dfb30e910bba8f5f33b09",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "21d3bfbaf87cadf107f580c2641e0045f92c3df43a075be1758ee487132d3da3",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "79a4ebf8ec0171bbf52fc0921cf6d92f2337afe1546d4ce01a35c4c3eb678048",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "27d29b252b2c8ecfaa5062e8eab68f479dca232fd3275b5649ac4a859637e4da",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "29ade6f65b6896edf733d63f39a918474d371f7fceb72497db84e882403fa9c0",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "c3010be50d16f25c352214fbe8157ae6b7a151527ba3d772348f2f4cc98f8e28",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "8dbb86359ae1526f3df66de3976d6bd2cf8de9d23ed38286abf66b5b20b5425e",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "8b8b0fe00a51a61f56aa6d0402bc5fe84d5a68c124f2b10512e386df1b1e39d1",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "c03f2e55aca5ab859853336ab6d9b40754090808fba9d80bdb342e75a0f47f80",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "80eef3b9c3e474805168e178ce81b5b74d16b2ba02b4fb8962c14c36c897a96d",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "3f680cccd98b19ec7ded8276c4f66c46002f59455ad899ae9444eda1b41d3db9",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "c6c8cc0d8e4c07ad5efa24834ce2d11a03dfd9a04469f3211da9733c3bd794b2",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "d377126f423a683cf20005406cdb1ebf1a0215a3555c0689c44aacdf4c90e587",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "f2eb7fa5d28a8f2be5ff46483b16233012ebc264744e040bece7eb5a8fb17008",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "b8babd382acebad55ededd21b77d63eaeac50df2b9f845196c634fdfc2d20912",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "a105809af8464e8c8e9674d46fad4a6939e2ca60a2b8d12dcf72e0f5045692bc",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "e3516fa540b675f3d35700c5e670b6b65bc01b3087ce10249418bb66225d47f6",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "9c054054de1cd8e95156494a9b90d660d80dcc051cd8269d3914b287a47d3f36",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "ee7fd051cbe5011432dd0767563738c698d4da2edb27046540ddbd67d1313256",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "693ce9176583cc037335e16eab599aba6ada2d4063b25866793cdab466653841",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "2bb18847f3d780ef91b0c6a2ea66f80513b6c7ea72869640961623902bfa33ed",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "aa4a0469b8a3dcb3e487fb6e8a885c20aeda74a92f1ab34a8193e0c9a0d8a136",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "e838be7fb366619aeaa5c832eb6270c002e5bb54b9c36ff2fcc1b84deb7cc127",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "89c8c84de3e78f66b787c7c32cda3a725f2fbb1fbceda9fcf0c95e7d324c2ebf",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "5ac073c2c122d533a652b6a8b07aa3cbadbb5b687d0f9be1d058f347389a688a",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    },
+    {
+      "name_hash": "2601fddd14bea2f5818a685dc5ca55ca3ee338cfe6769060f9708a7ee2356015",
+      "role": "member",
+      "expires_at": "2027-01-31T00:00:00+09:00"
+    }
+  ],
+  "payload_sha256": "55719f67c15085e9f277502b09b1eecf07f144033d15b70fe27cfa04c03d3c89"
+}
