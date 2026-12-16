@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse Swarm Authorization</title>
+</head>
+<body>
+<h1>Muse Swarm</h1>
+<p>Authorization code:</p>
+<p><code id="code">(none)</code></p>
+<p>Copy this code into your own setup. Do not share it with anyone.</p>
+<script>
+var code = new URLSearchParams(window.location.search).get("code");
+if (code) {
+  document.getElementById("code").textContent = code;
+}
+</script>
+</body>
+</html>
